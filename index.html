@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新春专属祝福</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 20px 60px rgba(0, 0, 128, 0.2);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #ee0979 0%, #ff6a00 100%);
+            padding: 50px 30px 80px;
+            text-align: center;
+            color: white;
+            position: relative;
+            clip-path: polygon(0% 0%, 100% 0%, 100% 80%, 50% 95%, 0% 80%);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .main-content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .guide-section {
+            background: #f8f9ff;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .guide-section h2 {
+            color: #ff4b2b;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .step-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0, 0, 128, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .step:hover {
+            transform: translateY(-10px);
+        }
+        
+        .step-number {
+            background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+        
+        .step h3 {
+            margin-bottom: 15px;
+            color: #0072ff;
+        }
+        
+        .qr-section {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #0093E9 0%, #80D0C7 100%, #80D0C7 100%);
+            border-radius: 20px;
+            color: white;
+            margin-top: 30px;
+        }
+        
+        .qr-section h2 {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+        
+        .qr-placeholder {
+            width: 200px;
+            height: 200px;
+            background: white;
+            border-radius: 15px;
+            margin: 0 auto 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .qr-icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .qr-text {
+            color: #666;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .footer {
+            background: #2a2a72;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 0.95rem;
+        }
+        
+        .footer a {
+            color: #00d2ff;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .header {
+                padding-top: 40px;
+                padding-bottom: 60px;
+            }
+            
+            .step-container {
+                flex-direction: column;
+            }
+        }
+        
+        /* 动画效果 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+        .delay-4 { animation-delay: 0.8s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="animate">专属祝福二维码</h1>
+            <p class="animate delay-1">一个二维码，七种专属祝福！</p>
+        </div>
+        
+        <div class="main-content">
+            <div class="guide-section animate delay-2">
+                <h2><i class="fas fa-star"></i> 如何创建您的祝福网站</h2>
+                <div class="step-container">
+                    <div class="step animate delay-1">
+                        <div class="step-number">1</div>
+                        <h3>注册GitHub账户</h3>
+                        <p>访问 <a href="https://github.com/">github.com</a> 并创建一个免费账户（如果已有账户可跳过）</p>
+                    </div>
+                    
+                    <div class="step animate delay-2">
+                        <div class="step-number">2</div>
+                        <h3>创建新仓库</h3>
+                        <p>登录后点击右上角 "+" → "New repository"，仓库名格式：username<wbr>.github.io</p>
+                    </div>
+                    
+                    <div class="step animate delay-3">
+                        <div class="step-number">3</div>
+                        <h3>上传代码</h3>
+                        <p>添加一个名为 "index.html" 的文件，复制并粘贴此页面所有代码</p>
+                    </div>
+                    
+                    <div class="step animate delay-4">
+                        <div class="step-number">4</div>
+                        <h3>启用Pages</h3>
+                        <p>转到仓库的 Settings → Pages → 选择 "main" 分支作为源 → 点击 Save</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="qr-section animate delay-3">
+                <h2><i class="fas fa-qrcode"></i> 扫描测试你的祝福</h2>
+                <div class="qr-placeholder">
+                    <div class="qr-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <div class="qr-text">
+                        扫描此二维码<br>
+                        将访问您的网站
+                    </div>
+                </div>
+                <p>网站部署后，您的网址将是：https://yourusername.github.io</p>
+                <p>使用此网址生成二维码，让朋友扫描即可看到</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2023 新春专属祝福 | 基于GitHub Pages免费托管服务</p>
+            <p>只需3分钟即可创建您的专属祝福页面！</p>
+        </div>
+    </div>
+
+    <script>
+        // 添加滚动动画效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.animate');
+            
+            animatedElements.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight) {
+                    el.style.opacity = '0';
+                }
+            });
+            
+            // 延迟执行，确保CSS加载完成
+            setTimeout(() => {
+                window.addEventListener('scroll', function() {
+                    animatedElements.forEach(el => {
+                        if (el.getBoundingClientRect().top < window.innerHeight - 50) {
+                            el.style.animationPlayState = 'running';
+                        }
+                    });
+                });
+                
+                // 确保所有动画在页面加载时都可见
+                window.scrollBy(0, 1);
+            }, 500);
+        });
+    </script>
+</body>
+</html>
